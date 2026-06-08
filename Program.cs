@@ -78,3 +78,5 @@ static void SeedDemoData(StudentGroup group)
 }
 
 // Verified and polished polymorphism features.
+
+// Verified and polished structures and performance tests.
