@@ -4,7 +4,11 @@ using System.Linq;
 using System.Collections.Generic;
 using System.IO;
 
-namespace Praktuchna_7_Stepoviy;
+using Praktuchna_7_Stepoviy.Models;
+using Praktuchna_7_Stepoviy.Services;
+using Praktuchna_7_Stepoviy.Shapes;
+
+namespace Praktuchna_7_Stepoviy.UI;
 
 /// <summary>
 /// Консольне меню ПР №6 — Поліморфізм та інтерфейси.
@@ -1308,7 +1312,7 @@ public class MenuHandler
         Console.WriteLine($"\n  Запуск тесту для {size} елементів...");
         Console.ResetColor();
 
-        string results = Praktuchna_7_Stepoviy.PerformanceTest.RunComparison(size);
+        string results = Praktuchna_7_Stepoviy.Services.PerformanceTest.RunComparison(size);
         Console.ForegroundColor = ConsoleColor.Cyan;
         Console.WriteLine(results);
         Console.ResetColor();

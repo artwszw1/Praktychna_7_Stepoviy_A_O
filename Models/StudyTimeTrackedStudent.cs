@@ -1,7 +1,7 @@
 using System;
 using System.Diagnostics.CodeAnalysis;
 
-namespace Praktuchna_7_Stepoviy;
+namespace Praktuchna_7_Stepoviy.Models;
 
 /// <summary>
 /// Варіант 10: Студент з відстеженням годин навчання (StudyTime).

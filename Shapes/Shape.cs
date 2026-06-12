@@ -1,6 +1,6 @@
 using System;
 
-namespace Praktuchna_7_Stepoviy;
+namespace Praktuchna_7_Stepoviy.Shapes;
 
 public abstract class Shape : IPrintable
 {

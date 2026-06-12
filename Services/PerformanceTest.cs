@@ -1,7 +1,9 @@
 using System;
 using System.Diagnostics;
 
-namespace Praktuchna_7_Stepoviy;
+using Praktuchna_7_Stepoviy.Models;
+
+namespace Praktuchna_7_Stepoviy.Services;
 
 public class PointClass
 {

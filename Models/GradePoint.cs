@@ -1,6 +1,6 @@
 using System;
 
-namespace Praktuchna_7_Stepoviy;
+namespace Praktuchna_7_Stepoviy.Models;
 
 /// <summary>
 /// Клас оцінки GradePoint (діапазон 0-10) з перевантаженими операторами.

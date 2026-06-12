@@ -1,6 +1,6 @@
 using System;
 
-namespace Praktuchna_7_Stepoviy;
+namespace Praktuchna_7_Stepoviy.Models;
 
 /// <summary>
 /// Абстрактний клас для представлення члена університету.

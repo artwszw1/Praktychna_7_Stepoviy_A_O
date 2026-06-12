@@ -1,6 +1,6 @@
 using System;
 
-namespace Praktuchna_7_Stepoviy;
+namespace Praktuchna_7_Stepoviy.Shapes;
 
 public class Circle : Shape, IResizable, IDrawable
 {
